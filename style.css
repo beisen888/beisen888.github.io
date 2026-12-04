@@ -1089,3 +1089,32 @@ html.ask-open body { position: fixed; left: 0; right: 0; width: 100%; }
   .builds { grid-template-columns: 1fr; gap: 40px; }
   .builds-head { margin-top: 64px; padding-top: 36px; }
 }
+
+/* ============ Lenses ============ */
+.lenses { border-top: 1px solid var(--rule); }
+.lens-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 40px; counter-reset: none; }
+.lens { display: flex; flex-direction: column; padding-top: 22px; border-top: 2px solid var(--ink); }
+.lens-k { margin: 0 0 14px; font-family: var(--display); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--label); }
+.lens-k span { color: var(--muted); font-weight: 600; margin-right: 10px; }
+.lens h3 { margin: 0 0 12px; font-family: var(--serif); font-weight: 600; font-size: 24px; line-height: 1.25; letter-spacing: -.005em; color: var(--ink); }
+.lens p:not(.lens-k) { margin: 0 0 18px; font-size: 16px; line-height: 1.6; color: var(--muted); }
+.lens-link { margin-top: auto; font-family: var(--display); font-size: 14px; font-weight: 600; text-decoration: none; }
+.lens-link::after { content: " \2192"; }
+.lens-link:hover { text-decoration: underline; }
+
+/* ============ Numbering ============ */
+.case-num, .build-num { font-family: var(--display); font-weight: 600; color: var(--muted); }
+.case-num { margin: 0 0 6px; font-size: 13px; letter-spacing: .08em; }
+.build-num { margin-right: 10px; }
+
+/* ============ Background ============ */
+.bg-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 56px; align-items: start; }
+.bg-grid .edu { display: block; }
+.bg-about { padding-top: 4px; font-size: 17px; }
+.bg-about p { color: var(--muted); }
+.ledger-mid { border-top: 1px solid var(--rule); }
+
+@media (max-width: 900px) {
+  .lens-list { grid-template-columns: 1fr; gap: 36px; }
+  .bg-grid { grid-template-columns: 1fr; gap: 24px; }
+}
