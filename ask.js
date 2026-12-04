@@ -110,13 +110,14 @@
     },
     {
       id: 'ai', q: 'How does Ben use AI?',
-      kw: ['ai', 'ai tools', 'artificial', 'chatgpt', 'claude', 'llm', 'technology', 'tech', 'automation', 'digital', 'website', 'built this'],
-      a: '<p>Comfortably, and with judgment:</p>' +
-        '<ul><li>Holds Tulane&rsquo;s AI Literacy Certificate and took an Artificial Intelligence Tools course.</li>' +
-        '<li>Built this website with AI.</li>' +
-        '<li>Uses Claude and ChatGPT day to day for research and drafting, and positions an AI product (Scriptus) at Edoc.</li></ul>' +
-        '<p>His take: use AI to move faster on research, analysis, and building, and keep the judgment calls human.</p>' +
-        see([['projects', 'Projects']]),
+      kw: ['ai', 'ai tools', 'artificial', 'chatgpt', 'claude', 'llm', 'technology', 'tech', 'automation', 'digital', 'website', 'built this', 'build', 'app', 'apps', 'cursor', 'magnolia', 'speakeasy', 'agent', 'agents', 'product', 'code', 'coding'],
+      a: '<p>He builds with it, not just chats with it:</p>' +
+        '<ul><li><b>My Magnolia:</b> a staff scheduling app for a care nonprofit, built in Cursor and live as a pilot. It targets their real problem, retention, with a team-fit quiz and activity-based shifts.</li>' +
+        '<li><b>SpeakEasy:</b> an interview-prep web app built with a teammate, with a Pitch Room game for elevator pitches.</li>' +
+        '<li><b>Family Year Book:</b> a Google AI Studio app that turns a year of family photos into a print-ready photo book.</li>' +
+        '<li>Built this website with AI, and holds Tulane&rsquo;s AI Literacy Certificate. Next up: his own team of AI agents.</li></ul>' +
+        '<p>His take: use AI to move faster on research and building, and keep the judgment calls human.</p>' +
+        see([['ai', 'Built with AI']]),
       next: ['edoc', 'skills', 'why']
     },
     {

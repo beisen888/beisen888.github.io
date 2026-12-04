@@ -623,6 +623,7 @@ console.log('%cHey, you opened the console.%c\nI built this site with AI. If you
       { label: 'Save contact card', hint: 'Adds Ben to your contacts', run: function () { location.href = 'assets/Ben-Eisen.vcf'; } },
       { label: 'Share this page', hint: 'QR code and link', run: function () { if (shareDlg) openShare(); } },
       { label: 'Toggle light or dark mode', hint: 'Theme', run: click('.theme-btn') },
+      { label: 'See what Ben built with AI', hint: 'Project', run: go('ai') },
       { label: 'Open the TSA case study', hint: 'Project', run: function () { go('case-tsa')(); var b = $('#case-tsa .case-toggle'); if (b && b.getAttribute('aria-expanded') !== 'true') b.click(); } },
       { label: 'See the Scriptus case study', hint: 'Project', run: function () { var t = document.getElementById('case-scriptus'); if (t) t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); } }
     ].concat(cmds);
