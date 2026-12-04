@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/ben-eisen.webp?v=3">
-  <link rel="stylesheet" href="style.css?v=20261203d">
+  <link rel="stylesheet" href="style.css?v=20261203e">
   <script>
     document.documentElement.classList.replace('no-js', 'js');
     try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
@@ -100,7 +100,7 @@
           <p class="status"><i aria-hidden="true"></i><span class="st-long">Seeking full-time strategy, finance &amp; marketing roles for 2027</span><span class="st-short">Full-time, 2027</span></p>
           <p class="hero-kicker">Tulane Freeman &rsquo;27 &middot; Management &amp; Marketing &middot; Psychology minor</p>
           <h1><span class="line"><span>Ben</span></span><span class="line"><span>Eisen</span></span></h1>
-          <p class="lede">Business strategy grounded in how people actually decide, built faster with AI.</p>
+          <p class="lede">Strategy grounded in how people decide, built faster with AI.</p>
           <p class="now"><span class="now-k">Now</span><span class="now-i">Growth Team, Edoc Service</span><span class="now-i">VP of Finance, Alpha Kappa Psi</span></p>
           <div class="actions">
             <a class="btn btn-sky" href="assets/Ben-Eisen-Resume.pdf" download>Download resume</a>
@@ -132,26 +132,26 @@
       <div class="wrap">
         <div class="split">
           <h2 class="block-title" id="approach-title">How I think</h2>
-          <p class="block-intro">I study business, minor in psychology, and build with AI. Most problems I work on need all three.</p>
+          
         </div>
         <ol class="lens-list">
           <li class="lens">
             <p class="lens-k"><span>01</span>Business</p>
             <h3>Solve the real problem, not the stated one.</h3>
-            <p>Qualico asked for better coordination. The actual issue was a structure that didn&rsquo;t match its strategy, so we centralized four things and left the rest alone.</p>
+            <p>Qualico asked for coordination. The real fix was structure.</p>
             <a class="lens-link" href="#case-qualico">Qualico case</a>
           </li>
           <li class="lens">
             <p class="lens-k"><span>02</span>Psychology</p>
-            <h3>People act on fit and pain, not features.</h3>
-            <p>Hospice leaders weren&rsquo;t shopping for software; they were losing staff. So the Scriptus whitepaper leads with burnout and staffing, then shows where the product helps.</p>
+            <h3>People act on pain, not features.</h3>
+            <p>Hospice leaders weren&rsquo;t buying software. They were losing staff, so that&rsquo;s where we led.</p>
             <a class="lens-link" href="#case-scriptus">Scriptus case</a>
           </li>
           <li class="lens">
             <p class="lens-k"><span>03</span>AI</p>
-            <h3>Build the test, keep the judgment human.</h3>
-            <p>When our consulting proposal for a care nonprofit hinged on a scheduling tool that didn&rsquo;t exist, I built a working prototype with AI tools instead of describing one.</p>
-            <a class="lens-link" href="#builds">What I&rsquo;ve built</a>
+            <h3>Prototype the recommendation.</h3>
+            <p>When a recommendation needs a tool that doesn&rsquo;t exist, I build it.</p>
+            <a class="lens-link" href="#case-magnolia">Magnolia system</a>
           </li>
         </ol>
       </div>
@@ -163,7 +163,7 @@
         <div class="split">
           <h2 class="block-title">Selected work</h2>
           <div>
-            <p class="block-intro">The problem, what I recommended, and the numbers behind it. Open any case for the full analysis and slides.</p>
+            <p class="block-intro">Internship work, client projects, and products I&rsquo;ve built. Click any screen to enlarge.</p>
           </div>
         </div>
 
@@ -201,10 +201,92 @@
           </div>
         </article>
 
-        <!-- TSA -->
-        <article class="case reveal" data-cat="strategy" id="case-tsa">
+        <article class="case reveal" id="case-magnolia">
           <div class="case-meta">
             <p class="case-num">02</p>
+            <p class="case-tag">Strategic consulting course, fall 2026</p>
+            <h3>A scheduling system built to keep staff</h3>
+            <p class="case-sum">Magnolia Community Services&rsquo; real problem was keeping staff, not hiring them. Our team proposed matching people to work they want. I built the system to run it.</p>
+            <p class="case-role"><strong>My role:</strong> Product spec and full build, using AI coding tools.</p>
+            <ul class="kpis" aria-label="Key numbers">
+              <li><b>22</b> database tables</li><li><b>43</b> access rules</li><li><b>120</b> residents scheduled</li>
+            </ul>
+            <p class="build-stack">Supabase &middot; Vercel &middot; Claude API &middot; Web Push</p>
+          </div>
+          <div class="case-body">
+            <figure class="showcase">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>HR &middot; Time clock</span></div>
+                <button type="button" class="zoom" data-lightbox="magnolia" data-src="assets/work/magnolia-hr-time.webp" data-caption="HR time clock: every check-in stamped by the server, with late, no-show and missed clock-out flags"><img src="assets/work/magnolia-hr-time.webp" alt="HR time clock with check-in times and late and no-show flags" width="1600" height="1025" loading="lazy"></button>
+              </div>
+              <button type="button" class="zoom showcase-phone" data-lightbox="magnolia" data-src="assets/work/magnolia-p-clockedin.webp" data-caption="Staff scan a QR code at the front office to clock in; the time is stamped by the server, not the phone"><img src="assets/work/magnolia-p-clockedin.webp" alt="Phone showing clocked in at 11:56 AM at Front Office, on time" width="780" height="1688" loading="lazy"></button>
+              <figcaption>Staff clock in by scanning a QR code at the front office. The server sets the time, so it can&rsquo;t be faked.</figcaption>
+            </figure>
+            <div class="app-thumbs">
+              <figure><button type="button" class="zoom" data-lightbox="magnolia" data-src="assets/work/magnolia-usual-form.webp" data-caption="Set your usual schedule once; it books itself every two weeks"><img src="assets/work/magnolia-usual-form.webp" alt="Usual schedule form with auto-booking" width="1600" height="1025" loading="lazy"></button><figcaption>Auto-booking</figcaption></figure>
+              <figure><button type="button" class="zoom" data-lightbox="magnolia" data-src="assets/work/magnolia-hr-temps.webp" data-caption="Temp forecast: open spots HR still needs to fill"><img src="assets/work/magnolia-hr-temps.webp" alt="Temps needed grid by day and shift block" width="1600" height="1025" loading="lazy"></button><figcaption>Temp forecast</figcaption></figure>
+              <figure><button type="button" class="zoom" data-lightbox="magnolia" data-src="assets/work/magnolia-hr-clusters.webp" data-caption="Residents grouped into monthly outing clusters"><img src="assets/work/magnolia-hr-clusters.webp" alt="Resident outing clusters" width="1600" height="1025" loading="lazy"></button><figcaption>Monthly clusters</figcaption></figure>
+            </div>
+            <button type="button" class="case-toggle" aria-expanded="false" aria-controls="more-magnolia"><span>How it works</span></button>
+            <div class="case-more" id="more-magnolia">
+              <div class="case-more-inner">
+              <dl class="case-steps">
+                <div><dt>Fit first</dt><dd>A six-question quiz matches new staff to an activity team. People stay longer in work that fits.</dd></div>
+                <div><dt>Rules in the database</dt><dd>Row-level security enforces policy: no double-booking, no overfilled teams, no edits to published schedules.</dd></div>
+                <div><dt>Fair sign-up</dt><dd>New hires and award winners pick first, then by rank. Full shifts get a waitlist that promotes automatically.</dd></div>
+                <div><dt>Temp forecasting</dt><dd>Open spots inside the three-day window go to HR, so the agency only fills real gaps.</dd></div>
+                <div><dt>Built for its users</dt><dd>Installs to the home screen, large-text mode, shift reminders by push, and a help bubble powered by Claude.</dd></div>
+              </dl>
+              <div class="phones" aria-label="Phone screens">
+                <button type="button" class="zoom phone" data-lightbox="magnolia" data-src="assets/work/magnolia-p-quizresult.webp" data-caption="Team-fit quiz result"><img src="assets/work/magnolia-p-quizresult.webp" alt="Quiz result recommending a team with match percentages" width="780" height="1688" loading="lazy"></button>
+                <button type="button" class="zoom phone" data-lightbox="magnolia" data-src="assets/work/magnolia-p-scanned.webp" data-caption="Clock-in after scanning the front-office QR code"><img src="assets/work/magnolia-p-scanned.webp" alt="Phone showing You are at the Front Office, Clock in" width="780" height="1688" loading="lazy"></button>
+              </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case reveal" id="case-speakeasy">
+          <div class="case-meta">
+            <p class="case-num">03</p>
+            <p class="case-tag">Team project, fall 2026</p>
+            <h3>SpeakEasy: an AI interview coach</h3>
+            <p class="case-sum">Practice interviews out loud and get graded. The centerpiece is Pitch Room, a game where a cartoon panel reacts to your elevator pitch as you speak.</p>
+            <p class="case-role"><strong>My role:</strong> Co-built the app with one teammate.</p>
+            <ul class="kpis" aria-label="Key numbers">
+              <li><b>4</b> rooms</li><li><b>5</b> scoring factors</li><li><b>Live</b> transcript</li>
+            </ul>
+            <p class="build-stack">Next.js &middot; TypeScript &middot; Postgres &middot; Claude and Groq APIs</p>
+          </div>
+          <div class="case-body">
+            <figure class="showcase">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>Pitch Room &middot; Panel</span></div>
+                <button type="button" class="zoom" data-lightbox="speakeasy" data-src="assets/work/speakeasy-live.webp" data-caption="Pitch Room: the panel reacts live while the transcript flags strong words and fillers"><img src="assets/work/speakeasy-live.webp" alt="Pitch Room with a three-person panel reacting and a live transcript" width="1600" height="1025" loading="lazy"></button>
+              </div>
+              <figcaption>The panel reacts in real time. The transcript highlights strong words and fillers as you talk.</figcaption>
+            </figure>
+            <div class="app-thumbs">
+              <figure><button type="button" class="zoom" data-lightbox="speakeasy" data-src="assets/work/speakeasy-results.webp" data-caption="Scored out of 100 on structure, pace, fillers, timing and confidence"><img src="assets/work/speakeasy-results.webp" alt="Results screen: 96, Grade A+, Standing ovation" width="1600" height="1025" loading="lazy"></button><figcaption>Scoring</figcaption></figure>
+              <figure><button type="button" class="zoom" data-lightbox="speakeasy" data-src="assets/work/speakeasy-rooms.webp" data-caption="Four rooms: one-on-one, panel, elevator, conference stage"><img src="assets/work/speakeasy-rooms.webp" alt="Room picker with four scenes" width="1600" height="1025" loading="lazy"></button><figcaption>Four rooms</figcaption></figure>
+              <figure><button type="button" class="zoom" data-lightbox="speakeasy" data-src="assets/work/speakeasy-landing.webp" data-caption="Landing page with a self-playing demo"><img src="assets/work/speakeasy-landing.webp" alt="SpeakEasy landing page" width="1600" height="1025" loading="lazy"></button><figcaption>Landing page</figcaption></figure>
+            </div>
+            <button type="button" class="case-toggle" aria-expanded="false" aria-controls="more-speakeasy"><span>How it works</span></button>
+            <div class="case-more" id="more-speakeasy">
+              <div class="case-more-inner">
+              <dl class="case-steps">
+                <div><dt>Scoring</dt><dd>Every pitch is graded on structure (who you are, what you do, proof, your ask), pace, filler words, timing, and confidence.</dd></div>
+                <div><dt>Coaching</dt><dd>Tips after each round, a follow-up question as a bonus round, and an AI rewrite you can rehearse on a teleprompter.</dd></div>
+                <div><dt>Practice mode</dt><dd>Describe your audience and AI writes questions for that setting, then grades your recorded answer.</dd></div>
+              </dl>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case reveal" data-cat="strategy" id="case-tsa">
+          <div class="case-meta">
+            <p class="case-num">04</p>
             <p class="case-tag">MGMT 4920, team of four, Sept 2026</p>
             <h3>Screen for objects, not behavior</h3>
             <p class="case-sum">We recommended the TSA retire SPOT, its behavior-detection program, and move that budget into scanners that find the dangerous object itself.</p>
@@ -257,10 +339,9 @@
           </div>
         </article>
 
-        <!-- Qualico -->
         <article class="case reveal" data-cat="strategy" id="case-qualico">
           <div class="case-meta">
-            <p class="case-num">03</p>
+            <p class="case-num">05</p>
             <p class="case-tag">Business Capstone, team of four, fall 2026</p>
             <h3>Connected decentralization at Qualico</h3>
             <p class="case-sum">How a fast-growing, decentralized homebuilder and real estate company can coordinate better without losing the entrepreneurial culture that made it successful.</p>
@@ -304,67 +385,6 @@
           </div>
         </article>
 
-        <!-- Builds -->
-        <div class="builds-head" id="builds">
-          <h3 class="builds-title">Things I&rsquo;ve built</h3>
-          <p class="block-intro">When a recommendation depends on a tool that doesn&rsquo;t exist yet, I build a working version to test it. Click any screen to enlarge.</p>
-        </div>
-        <article class="case appcase reveal" id="case-magnolia">
-          <div class="case-meta">
-            <p class="case-num">04</p>
-            <p class="case-tag">Strategic consulting course, fall 2026</p>
-            <h3>A scheduling system built to keep staff</h3>
-            <p class="case-sum">Our team&rsquo;s proposal to Magnolia Community Services argued its real problem was retention, and that filling gaps with agency temps was the expensive symptom. I built the working prototype behind the recommendation.</p>
-            <p class="case-role"><strong>My role:</strong> I turned the proposal into a product spec and built the full app with AI coding tools: staff side, HR side, and the database rules underneath.</p>
-            <ul class="kpis" aria-label="Key numbers">
-              <li><b>22</b> database tables</li><li><b>43</b> access rules</li><li><b>120</b> residents scheduled</li>
-            </ul>
-            <p class="build-stack">Supabase (Postgres) &middot; Vercel serverless &middot; Claude API &middot; Web Push &middot; Cursor</p>
-          </div>
-          <div class="case-body">
-            <figure class="browser">
-              <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>HR &middot; Temps needed</span></div>
-              <button type="button" class="zoom" data-lightbox="magnolia" data-src="assets/work/magnolia-hr-temps.webp" data-caption="HR: every open spot in the next 7 days, so HR books only the temps it needs"><img src="assets/work/magnolia-hr-temps.webp" alt="HR dashboard showing temp shifts needed by day and 4-hour block" loading="lazy" width="1600" height="1000"></button>
-            </figure>
-            <div class="app-thumbs">
-              <button type="button" class="zoom" data-lightbox="magnolia" data-src="assets/work/magnolia-hr-today.webp" data-caption="HR: today&rsquo;s action list"><img src="assets/work/magnolia-hr-today.webp" alt="HR action list with no-shows, open spots and publish actions" loading="lazy" width="1600" height="1000"></button>
-              <button type="button" class="zoom" data-lightbox="magnolia" data-src="assets/work/magnolia-hr-clusters.webp" data-caption="HR: residents dealt into monthly outing clusters"><img src="assets/work/magnolia-hr-clusters.webp" alt="Resident clusters for the month" loading="lazy" width="1600" height="1000"></button>
-              <button type="button" class="zoom" data-lightbox="magnolia" data-src="assets/work/magnolia-schedule.webp" data-caption="Staff: two-week sign-up with a 40-hour target"><img src="assets/work/magnolia-schedule.webp" alt="Schedule view with weekly hour targets and calendar" loading="lazy" width="1600" height="1000"></button>
-              <button type="button" class="zoom" data-lightbox="magnolia" data-src="assets/work/magnolia-week.webp" data-caption="Staff: my week, next shift, and hours to go"><img src="assets/work/magnolia-week.webp" alt="Staff home screen with hours and next shift" loading="lazy" width="1600" height="1000"></button>
-            </div>
-            <button type="button" class="case-toggle" aria-expanded="false" aria-controls="more-magnolia"><span>How it works</span></button>
-            <div class="case-more" id="more-magnolia">
-              <div class="case-more-inner">
-              <dl class="case-steps">
-                <div><dt>Fit first</dt><dd>New staff take a six-question quiz that matches them to an activity team, then sign up for outings and activities they actually want instead of a fixed house. That&rsquo;s the retention bet: people stay in work that fits them.</dd></div>
-                <div><dt>Rules in the database</dt><dd>Postgres row-level security enforces the policy, not the screen: staff can only take future shifts on their own teams, nobody gets double-booked, teams can&rsquo;t overfill, and published schedules lock.</dd></div>
-                <div><dt>Fair sign-up</dt><dd>New hires and merit-award winners pick first, then by rank. Full shifts get a waitlist, and when someone drops, the next person is promoted and alerted automatically.</dd></div>
-                <div><dt>Monthly clustering</dt><dd>HR enters residents once. Each month the app groups them into outing clusters of eight or fewer and sizes staffing at two DSPs plus one for each resident who needs one-on-one support.</dd></div>
-                <div><dt>Temp forecasting</dt><dd>Any spot still open inside the three-day window is flagged to HR with the hours, so the agency only gets called for real gaps.</dd></div>
-                <div><dt>Built for the users</dt><dd>Many staff aren&rsquo;t tech-savvy, so it installs to the phone home screen, has a large-text mode, uses a QR code at the front office for clock-in, sends shift reminders 24 hours and 1 hour ahead, and has a helper that answers questions with Claude, grounded in the app&rsquo;s own FAQ.</dd></div>
-              </dl>
-              <div class="phones" aria-label="Phone screens">
-                <button type="button" class="zoom phone" data-lightbox="magnolia" data-src="assets/work/magnolia-p-quiz.webp" data-caption="Phone: the team-fit quiz"><img src="assets/work/magnolia-p-quiz.webp" alt="Team-fit quiz on a phone" loading="lazy" width="780" height="1688"></button>
-                <button type="button" class="zoom phone" data-lightbox="magnolia" data-src="assets/work/magnolia-p-week.webp" data-caption="Phone: my week"><img src="assets/work/magnolia-p-week.webp" alt="Staff home screen on a phone" loading="lazy" width="780" height="1688"></button>
-                <button type="button" class="zoom phone" data-lightbox="magnolia" data-src="assets/work/magnolia-p-clock.webp" data-caption="Phone: QR clock-in"><img src="assets/work/magnolia-p-clock.webp" alt="Clock-in screen on a phone" loading="lazy" width="780" height="1688"></button>
-              </div>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <div class="builds">
-          <article class="build">
-            <p class="build-meta"><span class="build-num">05</span>Team project &middot; Fall 2026</p>
-            <h4>SpeakEasy, an AI interview coach</h4>
-            <p>A web app for practicing interviews, built with a teammate. Describe your audience and it writes questions for that exact setting, records your answer, and grades both content and delivery.</p>
-            <ul class="build-points">
-              <li><b>Pitch Room:</b> a timed elevator-pitch game with a live transcript that flags filler words, a score out of 100, an AI rewrite, and a teleprompter to rehearse it</li>
-              <li><b>Vocabulary:</b> flashcards tailored to your field with spaced repetition</li>
-            </ul>
-            <p class="build-stack">Next.js &middot; TypeScript &middot; Postgres &middot; Claude and Groq APIs</p>
-          </article>
-        </div>
       </div>
     </section>
 

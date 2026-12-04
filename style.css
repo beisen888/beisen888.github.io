@@ -1140,3 +1140,30 @@ html.ask-open body { position: fixed; left: 0; right: 0; width: 100%; }
   .phones { gap: 10px; }
   .phones img { border-width: 4px; border-radius: 16px; }
 }
+
+/* ============ Showcase (v5) ============ */
+.showcase { position: relative; margin: 0 0 16px; padding-right: 64px; }
+.showcase .browser { margin: 0; }
+.showcase-phone { position: absolute; right: 0; bottom: 34px; width: 24%; }
+.showcase-phone img { width: 100%; height: auto; border: 5px solid var(--ink); border-radius: 22px; box-shadow: 0 20px 40px -18px rgba(0,0,0,.45); }
+.showcase > figcaption { margin-top: 10px; padding-right: 22%; font-family: var(--display); font-size: 13px; color: var(--muted); }
+#case-speakeasy .showcase { padding-right: 0; }
+#case-speakeasy .showcase > figcaption { padding-right: 0; }
+.app-thumbs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.app-thumbs figure { margin: 0; }
+.app-thumbs figcaption { margin-top: 6px; font-family: var(--display); font-size: 12px; font-weight: 600; color: var(--muted); }
+.phones { grid-template-columns: repeat(2, minmax(0, 200px)); }
+.lens h3 { font-size: 22px; }
+.lens p:not(.lens-k) { margin-bottom: 14px; }
+.lenses .split { margin-bottom: 36px; }
+@media (max-width: 720px) {
+  .showcase { padding-right: 40px; }
+  .showcase-phone { width: 30%; bottom: 40px; border-radius: 14px; }
+  .showcase-phone img { border-width: 3px; border-radius: 14px; }
+  .showcase > figcaption { padding-right: 0; margin-top: 14px; }
+  .app-thumbs { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+}
+@media (max-width: 720px) {
+  .showcase-phone { bottom: auto; top: 14%; width: 28%; }
+  .showcase > figcaption { margin-top: 44px; }
+}
