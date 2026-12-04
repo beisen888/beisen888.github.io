@@ -1,5 +1,4 @@
 /* Ben Eisen portfolio, build 2026-10-11c */
-console.log('%cHey, you opened the console.%c\nI built this site with AI. If you like what you see: beisen@tulane.edu', 'font: 700 16px sans-serif; color: #0b4a36', 'font: 13px sans-serif');
 /* Ben Eisen portfolio: interactive layer.
    Everything here is progressive: the page reads fine without it. */
 (function () {
@@ -623,7 +622,6 @@ console.log('%cHey, you opened the console.%c\nI built this site with AI. If you
       { label: 'Save contact card', hint: 'Adds Ben to your contacts', run: function () { location.href = 'assets/Ben-Eisen.vcf'; } },
       { label: 'Share this page', hint: 'QR code and link', run: function () { if (shareDlg) openShare(); } },
       { label: 'Toggle light or dark mode', hint: 'Theme', run: click('.theme-btn') },
-      { label: 'See what Ben built with AI', hint: 'Project', run: go('ai') },
       { label: 'Open the TSA case study', hint: 'Project', run: function () { go('case-tsa')(); var b = $('#case-tsa .case-toggle'); if (b && b.getAttribute('aria-expanded') !== 'true') b.click(); } },
       { label: 'See the Scriptus case study', hint: 'Project', run: function () { var t = document.getElementById('case-scriptus'); if (t) t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); } }
     ].concat(cmds);

@@ -10,7 +10,7 @@
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Ben Eisen | Strategy, Finance &amp; Growth">
-  <meta property="og:description" content="Tulane Freeman '27, seeking full-time strategy, finance and marketing roles. Growth Team at Edoc Service. Runs a $65K budget as VP of Finance. Case studies and AI-built apps inside.">
+  <meta property="og:description" content="Tulane Freeman '27, seeking full-time strategy, finance and marketing roles. Growth Team at Edoc Service. Runs a $65K budget as VP of Finance. Case studies inside.">
   <meta property="og:image" content="https://beisen888.github.io/assets/og-card.jpg?v=3">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -20,7 +20,7 @@
   <link rel="canonical" href="https://beisen888.github.io/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Ben Eisen | Strategy, Finance &amp; Growth">
-  <meta name="twitter:description" content="Tulane Freeman '27, seeking full-time strategy, finance and marketing roles. Case studies, apps built with AI, and more.">
+  <meta name="twitter:description" content="Tulane Freeman '27, seeking full-time strategy, finance and marketing roles. Case studies and selected work.">
   <meta name="twitter:image" content="https://beisen888.github.io/assets/og-card.jpg?v=3">
   <meta name="color-scheme" content="light dark">
   <link rel="apple-touch-icon" href="assets/icon-180.png">
@@ -31,13 +31,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/ben-eisen.webp?v=3">
-  <link rel="stylesheet" href="style.css?v=20261203a">
+  <link rel="stylesheet" href="style.css?v=20261203b">
   <script>
     document.documentElement.classList.replace('no-js', 'js');
     try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
-  <script src="main.js?v=20261203a" defer></script>
-  <script src="ask.js?v=20261203a" defer></script>
+  <script src="main.js?v=20261203b" defer></script>
 
   <script type="application/ld+json">
   {
@@ -74,14 +73,11 @@
         <ul>
           <li><a href="#about" data-nav>About</a></li>
           <li><a href="#projects" data-nav>Projects</a></li>
-          <li><a href="#ai" data-nav>AI builds</a></li>
+          <li><a href="#builds" data-nav>Builds</a></li>
           <li><a href="#experience" data-nav>Experience</a></li>
           <li><a href="#contact" class="nav-cta" data-nav>Contact</a></li>
         </ul>
       </nav>
-      <button type="button" class="menu-btn" aria-haspopup="dialog" aria-controls="site-menu">
-        <span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-label">All sections</span>
-      </button>
       <button type="button" class="theme-btn" aria-label="Switch to dark mode" title="Switch light or dark mode">
         <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg>
         <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z"/></svg>
@@ -109,7 +105,6 @@
           <div class="actions">
             <a class="btn btn-sky" href="assets/Ben-Eisen-Resume.pdf" download>Download resume</a>
             <a class="btn btn-line" href="#projects">See my work</a>
-            <button type="button" class="btn btn-line quick-open"><span class="qo-ico" aria-hidden="true">&#9201;</span>Ben in 30 seconds</button>
           </div>
         </div>
       </div>
@@ -163,72 +158,15 @@
       </div>
     </section>
 
-    <!-- $BEN chart -->
-    <section class="block" id="trajectory">
-      <div class="wrap">
-        <div class="split">
-          <h2 class="block-title">The $BEN chart</h2>
-          <p class="block-intro">My path since 2023, plotted like a stock. Every point is a milestone. Tap a point or pick a year to see what happened.</p>
-        </div>
-        <div class="stock">
-          <div class="stock-head">
-            <div class="quote">
-              <span class="q-sym">$BEN</span>
-              <span class="q-price" aria-live="polite">Since 2023</span>
-              <span class="q-chg"><i aria-hidden="true">&#9650;</i> <span class="q-chg-text">12 milestones</span></span>
-            </div>
-            <div class="ranges" role="group" aria-label="Choose a year">
-              <button type="button" class="range" aria-pressed="true" data-range="all">All</button>
-              <button type="button" class="range" aria-pressed="false" data-range="2023">2023</button>
-              <button type="button" class="range" aria-pressed="false" data-range="2024">2024</button>
-              <button type="button" class="range" aria-pressed="false" data-range="2025">2025</button>
-              <button type="button" class="range" aria-pressed="false" data-range="2026">2026</button>
-              <button type="button" class="range" aria-pressed="false" data-range="2027">2027</button>
-            </div>
-          </div>
-          <div class="stock-plot">
-            <svg class="stock-svg" viewBox="0 0 1000 340" preserveAspectRatio="none" role="img" aria-label="Line chart of Ben's milestones from 2023 to 2027, rising steadily"></svg>
-            <div class="stock-tip" hidden></div>
-          </div>
-          <div class="stock-detail" aria-live="polite">
-            <p class="sd-date"></p>
-            <h3 class="sd-title"></h3>
-            <p class="sd-body"></p>
-          </div>
-          <ol class="milestones" aria-label="Milestones">
-            <li data-x="2023.62" data-v="12"><button type="button"><time>Aug 2023</time><b>Joined Alpha Kappa Psi</b></button><p>Joined Tulane&rsquo;s chapter of Alpha Kappa Psi, a pre-professional business fraternity, selected among the top 5% of applicants for leadership potential and completed professional development training.</p></li>
-            <li data-x="2024.18" data-v="20"><button type="button"><time>Mar 2024</time><b>Head coach, Special Olympics</b></button><p>Started leading practices for about 30 athletes, and later recruited 20+ student volunteers for a chapter ESPN ranked Top 5 nationally.</p></li>
-            <li data-x="2024.3" data-v="24"><button type="button"><time>Spring 2024</time><b>Joined Alpha Epsilon Pi</b></button><p>Became a brother of AEPi.</p></li>
-            <li data-x="2024.62" data-v="34"><button type="button"><time>Aug 2024</time><b>Elected Warden</b></button><p>Elected to the AKPsi officer board as a sophomore, addressing the chapter weekly alongside the President.</p></li>
-            <li data-x="2025.25" data-v="42"><button type="button"><time>Spring 2025</time><b>Led member standards</b></button><p>Ran the chapter&rsquo;s member standards process with 70+ structured interviews, finishing 30 minutes faster than usual.</p></li>
-            <li data-x="2025.42" data-v="52"><button type="button"><time>Summer 2025</time><b>Brand Ambassador</b></button><p>Represented nine national brands, converted 400+ leads, and beat national demo benchmarks with 10&ndash;15% conversion.</p></li>
-            <li data-x="2025.7" data-v="58"><button type="button"><time>Fall 2025</time><b>Studied in Barcelona</b></button><p>International business and psychology coursework at ESCI-UPF.</p></li>
-            <li data-x="2026.37" data-v="72"><button type="button"><time>May 2026</time><b>Edoc Growth Team</b></button><p>Selected as 1 of 6 on the Growth Team, working directly with the CEO and President on Scriptus.</p></li>
-            <li data-x="2026.62" data-v="84"><button type="button"><time>Aug 2026</time><b>VP of Finance</b></button><p>Took over the chapter budget and scholarship program for a 161-member pre-professional business fraternity.</p></li>
-            <li data-x="2026.78" data-v="92"><button type="button"><time>Fall 2026</time><b>Shipped the Scriptus whitepaper</b></button><p>Delivered Edoc&rsquo;s rebuilt 2026 whitepaper and target-account research, while presenting the TSA and Qualico cases in class.</p></li>
-            <li data-x="2026.9" data-v="98"><button type="button"><time>Nov 2026</time><b>Launched the My Magnolia pilot</b></button><p>Built a scheduling app for Magnolia Community Services with AI tools, aimed at their biggest problem: staff retention.</p></li>
-          <li data-x="2027.38" data-v="104" data-future="1"><button type="button"><time>May 2027</time><b>Graduating from Tulane</b></button><p>B.S. in Management from the A.B. Freeman School of Business. Next: a full-time role in strategy, finance, or marketing.</p></li>
-          </ol>
-          <p class="stock-note">Milestones, not to scale. The dashed segment is what&rsquo;s next.</p>
-        </div>
-      </div>
-    </section>
-
     <!-- Projects -->
     <section class="block block-tint" id="projects">
       <div class="wrap">
         <div class="split">
           <h2 class="block-title">Projects</h2>
           <div>
-            <p class="block-intro">Three cases from my internship and classes, plus the products I&rsquo;ve built with AI. Open any case for the full story and slides.</p>
+            <p class="block-intro">Three cases from my internship and coursework. Open any one for the full analysis and slides.</p>
           </div>
         </div>
-
-        <ul class="covers" aria-label="Project overview">
-          <li><a class="cover cv-scriptus" href="#case-scriptus"><span class="cv-tag">Edoc Service</span><b class="cv-title">Taking Scriptus to hospice leaders</b><span class="cv-stat"><em>20+</em> accounts researched</span></a></li>
-          <li><a class="cover cv-tsa" href="#case-tsa"><span class="cv-tag">MGMT 4920</span><b class="cv-title">Screen for objects, not behavior</b><span class="cv-stat"><em>$200M</em> a year redirected</span></a></li>
-          <li><a class="cover cv-qualico" href="#case-qualico"><span class="cv-tag">Business Capstone</span><b class="cv-title">Connected decentralization</b><span class="cv-stat"><em>24</em> month rollout</span></a></li>
-        </ul>
 
         <!-- Scriptus -->
         <article class="case reveal" data-cat="internship marketing" id="case-scriptus">
@@ -364,48 +302,25 @@
           </div>
         </article>
 
-        <!-- Built with AI -->
-        <div class="builds-head" id="ai">
-          <h3 class="builds-title">Built with AI</h3>
-          <p class="block-intro">I use AI tools to turn ideas into working products fast: scoping the problem like a consultant, then building the thing. Here&rsquo;s what I&rsquo;ve shipped.</p>
+        <!-- Builds -->
+        <div class="builds-head" id="builds">
+          <h3 class="builds-title">Things I&rsquo;ve built</h3>
+          <p class="block-intro">When a recommendation depends on a tool that doesn&rsquo;t exist yet, I build a working version to test it.</p>
         </div>
-        <ul class="builds">
-          <li class="build build-lead reveal">
-            <p class="build-meta"><span class="build-status s-live">Live pilot</span><span>Client consulting project &middot; Fall 2026</span></p>
-            <h4>My Magnolia: shift scheduling for a care nonprofit</h4>
-            <p>Magnolia Community Services&rsquo; biggest problem is retention, not hiring. I built a web app where direct support staff take a team-fit quiz, then sign up for activity-based outing clusters instead of fixed houses, so people pick work they actually want and stay longer.</p>
-            <ul class="build-points">
-              <li>Priority sign-up by rank, with new hires first in their first month</li>
-              <li>Two-week sign-up cycles, a waitlist, and a 3-day cancellation rule</li>
-              <li>Front-office QR clock-in and an HR view that flags unfilled spots, showing how many temp workers are needed</li>
-            </ul>
-            <ul class="kpis" aria-label="Key numbers"><li><b>120</b> residents served</li><li><b>15</b> activity clusters</li><li><b>2</b> staff per shift</li></ul>
-            <p class="build-stack">Cursor &middot; GitHub &middot; Vercel &middot; installs as a home-screen app</p>
-          </li>
-          <li class="build reveal">
-            <p class="build-meta"><span class="build-status s-team">Team build</span><span>Class project &middot; Fall 2026</span></p>
-            <h4>SpeakEasy: interview prep app</h4>
-            <p>A web app for practicing interviews, built with a teammate. Includes Pitch Room, a game for sharpening your elevator pitch.</p>
+        <div class="builds">
+          <article class="build">
+            <p class="build-meta">Strategic consulting course &middot; Fall 2026</p>
+            <h4>Staff scheduling for a care nonprofit</h4>
+            <p>Our team&rsquo;s proposal to Magnolia Community Services targeted staff retention, its biggest challenge. I built the prototype behind it: staff take a team-fit quiz and sign up for activity-based shifts instead of fixed houses, with rank-based priority, a waitlist, and an HR view that flags unfilled shifts before they go to a temp agency.</p>
+            <p class="build-stack">Prototype &middot; Cursor, GitHub, Vercel</p>
+          </article>
+          <article class="build">
+            <p class="build-meta">Team project &middot; Fall 2026</p>
+            <h4>SpeakEasy, an interview prep app</h4>
+            <p>A web app for practicing interviews, built with a teammate. It includes Pitch Room, an exercise for tightening your elevator pitch.</p>
             <p class="build-stack">Web app &middot; GitHub</p>
-          </li>
-          <li class="build reveal">
-            <p class="build-meta"><span class="build-status s-demo">Demoed live</span><span>Class project &middot; Oct 2026</span></p>
-            <h4>Family Year Book: AI photo book builder</h4>
-            <p>My mom spends hours building our family photo book every year. This phone app sorts photos by date and theme, picks the best ones, writes the year&rsquo;s story, and lays out a book ready to print through Shutterfly.</p>
-            <p class="build-stack">Google AI Studio &middot; mobile web app</p>
-          </li>
-          <li class="build reveal">
-            <p class="build-meta"><span class="build-status s-live">Live</span><span>Personal &middot; 30+ updates</span></p>
-            <h4>This website</h4>
-            <p>Designed and built with AI, including the live TSA decision matrix, the $BEN chart, and the &ldquo;Ask about Ben&rdquo; assistant in the corner.</p>
-            <p class="build-stack">HTML, CSS, JavaScript &middot; GitHub Pages</p>
-          </li>
-          <li class="build build-next reveal">
-            <p class="build-meta"><span class="build-status s-next">Building now</span><span>Winter 2026</span></p>
-            <h4>My own team of AI agents</h4>
-            <p>Learning to build AI agents that handle real tasks for me, from research to scheduling.</p>
-          </li>
-        </ul>
+          </article>
+        </div>
 
       </div>
     </section>
@@ -501,45 +416,9 @@
             <h3>Tulane University, A.B. Freeman School of Business</h3>
             <p class="entry-org">B.S. in Management, May 2027 &middot; GPA 3.65</p>
             <p>Majors in Management and Marketing, minor in Psychology. Dean&rsquo;s List, Merit Scholarship. Study abroad at ESCI-UPF, Barcelona, fall 2025.</p>
-            <p class="edu-course"><strong>Tools:</strong> HubSpot CRM, Excel, Asana, Canva. <strong>AI and building:</strong> Claude, ChatGPT, Cursor, Google AI Studio, GitHub, Vercel. <strong>Certifications:</strong> AI Literacy (Tulane), HubSpot Academy.</p>
+            <p class="edu-course"><strong>Business tools:</strong> Excel, HubSpot CRM, Asana, Canva. <strong>Building:</strong> Claude, ChatGPT, Cursor, Supabase, GitHub, Vercel. <strong>Certifications:</strong> AI Literacy (Tulane), HubSpot Academy.</p>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- Advice -->
-    <section class="block advice" id="advice">
-      <div class="wrap split">
-        <div>
-          <h2 class="block-title">Teach me something</h2>
-          <p class="advice-lede">I&rsquo;m a senior at Tulane and a constant learner. If you&rsquo;ve been where I&rsquo;m headed, I&rsquo;d love to hear what you wish you&rsquo;d known about careers, business, or life after college.</p>
-          <p class="advice-note">Your note comes straight to my inbox. I read every one.</p>
-        </div>
-        <form class="advice-form" data-endpoint="https://formspree.io/f/xzedvybb" action="https://formspree.io/f/xzedvybb" method="POST" novalidate>
-          <label class="field field-wide">
-            <span>Your advice</span>
-            <textarea name="advice" rows="5" maxlength="1000" required placeholder="The best career advice I ever got was&hellip;"></textarea>
-            <small class="count"><b>0</b> / 1000</small>
-          </label>
-          <label class="field">
-            <span>Your name <em>(optional)</em></span>
-            <input type="text" name="name" maxlength="80" autocomplete="name">
-          </label>
-          <label class="field">
-            <span>What you do <em>(optional)</em></span>
-            <input type="text" name="role" maxlength="80" placeholder="e.g. Consultant, Tulane &rsquo;15">
-          </label>
-          <label class="hp" aria-hidden="true">Leave this empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
-          <div class="form-foot">
-            <button type="submit" class="btn btn-solid">Send advice</button>
-            <p class="form-msg" role="status" aria-live="polite"></p>
-          </div>
-          <div class="advice-thanks" hidden>
-            <h3 tabindex="-1">Thank you.</h3>
-            <p></p>
-            <button type="button" class="again">Share another piece of advice</button>
-          </div>
-        </form>
       </div>
     </section>
 
@@ -547,7 +426,7 @@
     <section class="contact" id="contact">
       <div class="wrap contact-inner">
         <h2>Let&rsquo;s talk.</h2>
-        <p>I&rsquo;m looking for full-time roles in strategy, finance, and marketing starting after I graduate in May 2027. Email is the fastest way to reach me, or <a href="#advice" class="inline-light">leave me some advice</a>.</p>
+        <p>I&rsquo;m looking for full-time roles in strategy, finance, and marketing starting after I graduate in May 2027. Email is the fastest way to reach me.</p>
         <div class="actions">
           <a class="btn btn-sky" href="mailto:beisen@tulane.edu">beisen@tulane.edu</a>
           <button type="button" class="btn btn-line copy-btn" data-copy="beisen@tulane.edu">Copy email</button>
@@ -556,8 +435,6 @@
         </div>
         <div class="contact-extras">
           <a class="extra" href="assets/Ben-Eisen.vcf" download><span class="extra-ico" aria-hidden="true">+</span>Save my contact</a>
-          <button type="button" class="extra share-btn"><span class="extra-ico" aria-hidden="true">&#8599;</span>Share this page</button>
-          <p class="local-time" aria-live="off"><span class="lt-dot" aria-hidden="true"></span><span class="lt-text">Based in New Orleans and Chicago</span></p>
         </div>
       </div>
     </section>
@@ -566,8 +443,8 @@
 
   <footer class="footer" id="colophon">
     <div class="wrap footer-inner">
-      <p>&copy; 2026 Benjamin N. Eisen, Chicago and New Orleans</p>
-      <p>Built by Ben with AI &middot; <b class="cs-commits">30+</b> updates shipped, last updated <b class="cs-updated">December 2026</b></p>
+      <p>&copy; 2026 Benjamin N. Eisen</p>
+      <p>New Orleans and Chicago</p>
     </div>
   </footer>
   <dialog class="lightbox" aria-label="Enlarged slide">
@@ -579,105 +456,6 @@
       <p class="lb-cap"></p>
     </div>
   </dialog>
-  <dialog class="site-menu" id="site-menu" aria-label="All sections">
-    <div class="menu-inner">
-      <div class="menu-top">
-        <p class="menu-title">Jump to a section</p>
-        <button type="button" class="menu-close">Close <span aria-hidden="true">&times;</span></button>
-      </div>
-      <ol class="menu-list"><li><a href="#top" data-nav><span class="mi-num">01</span><span class="mi-name">Top</span><span class="mi-desc">Name, photo, and resume</span></a></li><li><a href="#numbers" data-nav><span class="mi-num">02</span><span class="mi-name">By the numbers</span><span class="mi-desc">Key figures at a glance</span></a></li><li><a href="#about" data-nav><span class="mi-num">03</span><span class="mi-name">About</span><span class="mi-desc">Who I am</span></a></li><li><a href="#trajectory" data-nav><span class="mi-num">04</span><span class="mi-name">The $BEN chart</span><span class="mi-desc">My path since 2023</span></a></li><li><a href="#projects" data-nav><span class="mi-num">05</span><span class="mi-name">Projects</span><span class="mi-desc">Three case studies</span></a></li><li><a href="#ai" data-nav><span class="mi-num">06</span><span class="mi-name">Built with AI</span><span class="mi-desc">Apps and tools I&rsquo;ve shipped</span></a></li><li><a href="#experience" data-nav><span class="mi-num">07</span><span class="mi-name">Experience</span><span class="mi-desc">Edoc and brand ambassador</span></a></li><li><a href="#leadership" data-nav><span class="mi-num">08</span><span class="mi-name">Leadership</span><span class="mi-desc">Alpha Kappa Psi and Special Olympics</span></a></li><li><a href="#education" data-nav><span class="mi-num">09</span><span class="mi-name">Education</span><span class="mi-desc">Tulane Freeman and Barcelona</span></a></li><li><a href="#advice" data-nav><span class="mi-num">10</span><span class="mi-name">Teach me something</span><span class="mi-desc">Leave me a piece of advice</span></a></li><li><a href="#contact" data-nav><span class="mi-num">11</span><span class="mi-name">Contact</span><span class="mi-desc">Email, LinkedIn, and resume</span></a></li></ol>
-      <div class="menu-actions">
-        <a class="btn btn-sky" href="assets/Ben-Eisen-Resume.pdf" download>Download resume</a>
-        <button type="button" class="btn btn-line quick-open menu-quick">Ben in 30 seconds</button>
-        <button type="button" class="btn btn-line menu-ask">Ask about Ben</button>
-        <a class="btn btn-line" href="mailto:beisen@tulane.edu">Email me</a>
-        <a class="btn btn-line" href="https://www.linkedin.com/in/ben-eisen/" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-    </div>
-  </dialog>
-  <dialog class="quick" aria-labelledby="quick-title">
-    <div class="quick-grid">
-      <aside class="quick-side">
-        <img src="assets/ben-eisen.webp?v=3" alt="" width="960" height="1200">
-        <div>
-          <p class="qs-kicker">The 30-second version</p>
-          <h2 id="quick-title">Ben Eisen</h2>
-          <p class="qs-sub">Tulane Freeman, Class of 2027<br>Management and Marketing, 3.65 GPA</p>
-          <p class="qs-status"><i aria-hidden="true"></i>Seeking full-time roles starting after May 2027</p>
-        </div>
-      </aside>
-      <div class="quick-main">
-        <button type="button" class="quick-close" aria-label="Close">&times;</button>
-        <section>
-          <h3>Right now</h3>
-          <p>Finance &amp; Growth Strategy Intern at <b>Edoc Service</b>, one of six on the Growth Team working directly with the CEO and President.</p>
-        </section>
-        <section>
-          <h3>Three things I&rsquo;ve done</h3>
-          <ol class="quick-wins">
-            <li><b>$65K+</b><span>annual budget I run as VP of Finance for a 161-member business fraternity, plus $12K+ in scholarships awarded each year</span></li>
-            <li><b>8 pages, 20+ accounts</b><span>rebuilt Edoc&rsquo;s Scriptus whitepaper and built the target-account research behind its campaign</span></li>
-            <li><b>400+</b><span>leads converted as a brand ambassador, beating national benchmarks with 10&ndash;15% conversion</span></li>
-          </ol>
-        </section>
-        <section class="quick-two">
-          <div><h3>Strongest at</h3><p>Strategy, communication, and building with AI</p></div>
-          <div><h3>Location</h3><p>Chicago first, open to relocating</p></div>
-        </section>
-        <div class="quick-actions">
-          <a class="btn btn-solid" href="assets/Ben-Eisen-Resume.pdf" download>Download resume</a>
-          <a class="btn btn-outline" href="mailto:beisen@tulane.edu">Email Ben</a>
-          <a class="btn btn-outline" href="https://www.linkedin.com/in/ben-eisen/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn btn-outline" href="assets/Ben-Eisen.vcf" download>Save contact</a>
-        </div>
-        <div class="quick-links">
-          <button type="button" class="quick-more" data-go="projects">See the full case studies</button>
-          <button type="button" class="quick-more" data-go="ai">See what I&rsquo;ve built with AI</button>
-          <button type="button" class="quick-more quick-advice" data-go="advice">Have advice for a soon-to-be grad? Leave Ben a note</button>
-        </div>
-      </div>
-    </div>
-  </dialog>
-  <dialog class="share-dlg" aria-label="Share this page">
-    <div class="share-inner">
-      <button type="button" class="share-close" aria-label="Close">&times;</button>
-      <h2>Share my portfolio</h2>
-      <p>Scan to open it on your phone, or copy the link.</p>
-      <div class="qr" aria-hidden="true"></div>
-      <div class="share-url"><input type="text" readonly aria-label="Page link"><button type="button" class="btn btn-solid share-copy">Copy link</button></div>
-    </div>
-  </dialog>
-  <dialog class="cmdk" aria-label="Quick search">
-    <div class="cmdk-inner">
-      <input type="text" class="cmdk-input" placeholder="Jump to a section or run an action&hellip;" aria-label="Search sections and actions" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="cmdk-list">
-      <ul class="cmdk-list" id="cmdk-list" role="listbox"></ul>
-      <p class="cmdk-foot"><kbd>&uarr;</kbd><kbd>&darr;</kbd> to move &middot; <kbd>Enter</kbd> to go &middot; <kbd>Esc</kbd> to close</p>
-    </div>
-  </dialog>
-  <nav class="rail" aria-label="Section progress"><ol><li><a href="#top" data-nav aria-label="Top"><span class="rail-label">Top</span></a></li><li><a href="#numbers" data-nav aria-label="By the numbers"><span class="rail-label">By the numbers</span></a></li><li><a href="#about" data-nav aria-label="About"><span class="rail-label">About</span></a></li><li><a href="#trajectory" data-nav aria-label="The $BEN chart"><span class="rail-label">The $BEN chart</span></a></li><li><a href="#projects" data-nav aria-label="Projects"><span class="rail-label">Projects</span></a></li><li><a href="#ai" data-nav aria-label="Built with AI"><span class="rail-label">Built with AI</span></a></li><li><a href="#experience" data-nav aria-label="Experience"><span class="rail-label">Experience</span></a></li><li><a href="#leadership" data-nav aria-label="Leadership"><span class="rail-label">Leadership</span></a></li><li><a href="#education" data-nav aria-label="Education"><span class="rail-label">Education</span></a></li><li><a href="#advice" data-nav aria-label="Teach me something"><span class="rail-label">Teach me something</span></a></li><li><a href="#contact" data-nav aria-label="Contact"><span class="rail-label">Contact</span></a></li></ol></nav>
   <div class="toast" role="status" aria-live="polite"></div>
-  <button type="button" class="ask-launch" aria-controls="ask-panel" aria-expanded="false">
-    <img src="assets/ben-eisen.webp?v=3" alt="" width="40" height="40"><span class="al-text"><b>Ask about Ben</b><small>Questions, answered</small></span>
-  </button>
-  <section class="ask" id="ask-panel" role="dialog" aria-label="Ask about Ben" hidden>
-    <header class="ask-head">
-      <img src="assets/ben-eisen.webp?v=3" alt="" width="40" height="40">
-      <div><b>Ask about Ben</b><small>Answers drawn from his resume and projects</small></div>
-      <button type="button" class="ask-close" aria-label="Close">&times;</button>
-    </header>
-    <div class="ask-log" role="log" aria-live="polite"></div>
-    <div class="ask-chips" aria-label="Suggested questions"></div>
-    <form class="ask-form" autocomplete="off">
-      <input type="text" class="ask-input" placeholder="Ask anything, e.g. &ldquo;Would Ben fit in consulting?&rdquo;" aria-label="Your question" maxlength="200">
-      <button type="submit" class="ask-send" aria-label="Send">&uarr;</button>
-    </form>
-  </section>
-  <div class="dock" role="toolbar" aria-label="Quick actions">
-    <a class="dock-btn dock-primary" href="assets/Ben-Eisen-Resume.pdf" download><span aria-hidden="true">&#8595;</span> Resume</a>
-    <button type="button" class="dock-btn quick-open"><span aria-hidden="true">&#9201;</span> 30-sec view</button>
-    <button type="button" class="dock-btn dock-ask" aria-controls="ask-panel">Ask</button>
-    <a class="dock-btn" href="mailto:beisen@tulane.edu">Email</a>
-    <button type="button" class="dock-btn dock-top" aria-label="Back to top">&uarr;</button>
-  </div>
 </body>
 </html>
