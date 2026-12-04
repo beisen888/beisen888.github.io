@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/ben-eisen.webp?v=3">
-  <link rel="stylesheet" href="style.css?v=20261203c">
+  <link rel="stylesheet" href="style.css?v=20261203d">
   <script>
     document.documentElement.classList.replace('no-js', 'js');
     try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
@@ -307,23 +307,64 @@
         <!-- Builds -->
         <div class="builds-head" id="builds">
           <h3 class="builds-title">Things I&rsquo;ve built</h3>
-          <p class="block-intro">When a recommendation depends on a tool that doesn&rsquo;t exist yet, I build a working version to test it.</p>
+          <p class="block-intro">When a recommendation depends on a tool that doesn&rsquo;t exist yet, I build a working version to test it. Click any screen to enlarge.</p>
         </div>
+        <article class="case appcase reveal" id="case-magnolia">
+          <div class="case-meta">
+            <p class="case-num">04</p>
+            <p class="case-tag">Strategic consulting course, fall 2026</p>
+            <h3>A scheduling system built to keep staff</h3>
+            <p class="case-sum">Our team&rsquo;s proposal to Magnolia Community Services argued its real problem was retention, and that filling gaps with agency temps was the expensive symptom. I built the working prototype behind the recommendation.</p>
+            <p class="case-role"><strong>My role:</strong> I turned the proposal into a product spec and built the full app with AI coding tools: staff side, HR side, and the database rules underneath.</p>
+            <ul class="kpis" aria-label="Key numbers">
+              <li><b>22</b> database tables</li><li><b>43</b> access rules</li><li><b>120</b> residents scheduled</li>
+            </ul>
+            <p class="build-stack">Supabase (Postgres) &middot; Vercel serverless &middot; Claude API &middot; Web Push &middot; Cursor</p>
+          </div>
+          <div class="case-body">
+            <figure class="browser">
+              <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>HR &middot; Temps needed</span></div>
+              <button type="button" class="zoom" data-lightbox="magnolia" data-src="assets/work/magnolia-hr-temps.webp" data-caption="HR: every open spot in the next 7 days, so HR books only the temps it needs"><img src="assets/work/magnolia-hr-temps.webp" alt="HR dashboard showing temp shifts needed by day and 4-hour block" loading="lazy" width="1600" height="1000"></button>
+            </figure>
+            <div class="app-thumbs">
+              <button type="button" class="zoom" data-lightbox="magnolia" data-src="assets/work/magnolia-hr-today.webp" data-caption="HR: today&rsquo;s action list"><img src="assets/work/magnolia-hr-today.webp" alt="HR action list with no-shows, open spots and publish actions" loading="lazy" width="1600" height="1000"></button>
+              <button type="button" class="zoom" data-lightbox="magnolia" data-src="assets/work/magnolia-hr-clusters.webp" data-caption="HR: residents dealt into monthly outing clusters"><img src="assets/work/magnolia-hr-clusters.webp" alt="Resident clusters for the month" loading="lazy" width="1600" height="1000"></button>
+              <button type="button" class="zoom" data-lightbox="magnolia" data-src="assets/work/magnolia-schedule.webp" data-caption="Staff: two-week sign-up with a 40-hour target"><img src="assets/work/magnolia-schedule.webp" alt="Schedule view with weekly hour targets and calendar" loading="lazy" width="1600" height="1000"></button>
+              <button type="button" class="zoom" data-lightbox="magnolia" data-src="assets/work/magnolia-week.webp" data-caption="Staff: my week, next shift, and hours to go"><img src="assets/work/magnolia-week.webp" alt="Staff home screen with hours and next shift" loading="lazy" width="1600" height="1000"></button>
+            </div>
+            <button type="button" class="case-toggle" aria-expanded="false" aria-controls="more-magnolia"><span>How it works</span></button>
+            <div class="case-more" id="more-magnolia">
+              <div class="case-more-inner">
+              <dl class="case-steps">
+                <div><dt>Fit first</dt><dd>New staff take a six-question quiz that matches them to an activity team, then sign up for outings and activities they actually want instead of a fixed house. That&rsquo;s the retention bet: people stay in work that fits them.</dd></div>
+                <div><dt>Rules in the database</dt><dd>Postgres row-level security enforces the policy, not the screen: staff can only take future shifts on their own teams, nobody gets double-booked, teams can&rsquo;t overfill, and published schedules lock.</dd></div>
+                <div><dt>Fair sign-up</dt><dd>New hires and merit-award winners pick first, then by rank. Full shifts get a waitlist, and when someone drops, the next person is promoted and alerted automatically.</dd></div>
+                <div><dt>Monthly clustering</dt><dd>HR enters residents once. Each month the app groups them into outing clusters of eight or fewer and sizes staffing at two DSPs plus one for each resident who needs one-on-one support.</dd></div>
+                <div><dt>Temp forecasting</dt><dd>Any spot still open inside the three-day window is flagged to HR with the hours, so the agency only gets called for real gaps.</dd></div>
+                <div><dt>Built for the users</dt><dd>Many staff aren&rsquo;t tech-savvy, so it installs to the phone home screen, has a large-text mode, uses a QR code at the front office for clock-in, sends shift reminders 24 hours and 1 hour ahead, and has a helper that answers questions with Claude, grounded in the app&rsquo;s own FAQ.</dd></div>
+              </dl>
+              <div class="phones" aria-label="Phone screens">
+                <button type="button" class="zoom phone" data-lightbox="magnolia" data-src="assets/work/magnolia-p-quiz.webp" data-caption="Phone: the team-fit quiz"><img src="assets/work/magnolia-p-quiz.webp" alt="Team-fit quiz on a phone" loading="lazy" width="780" height="1688"></button>
+                <button type="button" class="zoom phone" data-lightbox="magnolia" data-src="assets/work/magnolia-p-week.webp" data-caption="Phone: my week"><img src="assets/work/magnolia-p-week.webp" alt="Staff home screen on a phone" loading="lazy" width="780" height="1688"></button>
+                <button type="button" class="zoom phone" data-lightbox="magnolia" data-src="assets/work/magnolia-p-clock.webp" data-caption="Phone: QR clock-in"><img src="assets/work/magnolia-p-clock.webp" alt="Clock-in screen on a phone" loading="lazy" width="780" height="1688"></button>
+              </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
         <div class="builds">
           <article class="build">
-            <p class="build-meta"><span class="build-num">04</span>Strategic consulting course &middot; Fall 2026</p>
-            <h4>Staff scheduling for a care nonprofit</h4>
-            <p>Our team&rsquo;s proposal to Magnolia Community Services targeted staff retention, its biggest challenge. I built the prototype behind it: staff take a team-fit quiz and sign up for activity-based shifts instead of fixed houses, with rank-based priority, a waitlist, and an HR view that flags unfilled shifts before they go to a temp agency.</p>
-            <p class="build-stack">Prototype &middot; Cursor, GitHub, Vercel</p>
-          </article>
-          <article class="build">
             <p class="build-meta"><span class="build-num">05</span>Team project &middot; Fall 2026</p>
-            <h4>SpeakEasy, an interview prep app</h4>
-            <p>A web app for practicing interviews, built with a teammate. It includes Pitch Room, an exercise for tightening your elevator pitch.</p>
-            <p class="build-stack">Web app &middot; GitHub</p>
+            <h4>SpeakEasy, an AI interview coach</h4>
+            <p>A web app for practicing interviews, built with a teammate. Describe your audience and it writes questions for that exact setting, records your answer, and grades both content and delivery.</p>
+            <ul class="build-points">
+              <li><b>Pitch Room:</b> a timed elevator-pitch game with a live transcript that flags filler words, a score out of 100, an AI rewrite, and a teleprompter to rehearse it</li>
+              <li><b>Vocabulary:</b> flashcards tailored to your field with spaced repetition</li>
+            </ul>
+            <p class="build-stack">Next.js &middot; TypeScript &middot; Postgres &middot; Claude and Groq APIs</p>
           </article>
         </div>
-
       </div>
     </section>
 
